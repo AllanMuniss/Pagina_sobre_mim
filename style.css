@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(120deg, #5a5a5a, #886d5d);
+    width: 100vw;
+    height: 100vh;
+    overflow-x: none;
+}
+.container{
+    position: relative;
+    margin-left: auto;
+    margin-top: -3vh;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 40px;
+    gap: 20px;
+}
+.profile{
+        background-color: rgb(240, 225, 216);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+    gap: 20px;
+}
+.avatar{
+    background-color: blueviolet;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background-image: url("avatar.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.left-profile{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.apresent{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+.description{
+    text-align: justify;
+}
+.more-info-btn{
+    border: none;
+    box-shadow: 0 0 3px #2b1b06;
+    background-color: #2b1b06;
+    color: aliceblue;
+    width: 120px;
+    height: 25px;
+    cursor: pointer;
+}
+
+
+
+.right-profile{
+    position: relative;
+    padding-left: 20px;
+    min-height: 100px;
+    min-width: 40%;
+    border-left: 4px solid #582d14;
+    display: flex;
+    flex-direction: column;
+}
+.nome{
+    margin-bottom: 50px;
+    font-weight: 600;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-bottom:1px solid #582d14;
+}
+.experienc{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+    
+}
+.exprienc-content{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.exp-icon{
+    transform: scale(1.4);
+    width: 30px;
+    height: 30px;
+    background-color: #2b1b061f;
+    border-radius: 50%;
+}
+
+.experience{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    width: 100%;
+    height: 40px;
+    border-bottom: 1px solid #818181;
+}
+.especialidades{
+    color: aliceblue;
+}
+.especialidades-intens{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.especialidade-iten{
+    background-color: #554f48ab;
+    color: rgb(245, 245, 245);
+    min-height: 130px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 10px;
+    margin-bottom: 30px;
+    color: aliceblue;
+}
+
+.contact-btn{
+    width: 150px;
+    height: 30px;
+}
+
+.contact-title,.especialidades-title{
+    margin-bottom: 15px;
+}
